@@ -10,7 +10,7 @@ Tarayıcıda çalışan video düzenleyici. Videoların bilgisayarından çıkma
 **[Boya Meydanı](https://github.com/Feridun44/boya-meydani)** · [Hemen oyna](https://feridun44.github.io/boya-meydani/)
 <br>Üyeliksiz, linkle oynanan çok oyunculu boya savaşı oyunu.
 
-**[WhatsApp Sohbet Görüntüleyici](https://github.com/Feridun44/whatsapp-txt-d-n-t-rme)**<br>
+**[WhatsApp Sohbet Görüntüleyici](https://github.com/Feridun44/whatsapp-sohbet-goruntuleyici)**<br>
 Dışa aktarılan sohbetleri okumak ve içinde arama yapmak için web uygulaması.
 
 ## 🛠️ Kullandıklarım
